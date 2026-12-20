@@ -1,10 +1,8 @@
 class Solution {
-    int ct = 0;
     public boolean helper(int[][] grid,int i,int j,int val){
         int n = grid.length;
-        ct++;
         // base case
-        if(grid[i][j] == n*n - 1 && ct == n*n){
+        if(grid[i][j] == n*n - 1){
             return true;
         }
 
